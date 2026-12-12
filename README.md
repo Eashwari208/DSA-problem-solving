@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0017-letter-combinations-of-a-phone-number) |
 ## Sliding Window
 |  |
 | ------- |
@@ -22,4 +23,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0009-palindrome-number) |
+## String
+|  |
+| ------- |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0017-letter-combinations-of-a-phone-number) |
+## Backtracking
+|  |
+| ------- |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0017-letter-combinations-of-a-phone-number) |
 <!---LeetCode Topics End-->
