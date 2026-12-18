@@ -7,45 +7,35 @@
  * };
  */
 class Solution {
-private:
-    ListNode* FloydDetectLoop(ListNode* head) {
-    if(head == NULL) {
-        return NULL;
-    }
+public:
+    ListNode *detectCycle(ListNode *head) {
+        ListNode* slow = head;
+        ListNode* fast = head;
 
-    ListNode* slow = head;
-    ListNode* fast = head;
+        // Phase 1: Detect cycle
+        while (fast != NULL && fast->next != NULL) {
 
-    while(slow != NULL && fast != NULL) {
-        fast = fast->next;
+            slow = slow->next;
+            fast = fast->next->next;
 
-        if(fast != NULL) {
+            if (slow == fast) {
+                break;
+            }
+        }
+
+        // No cycle exists
+        if (fast == NULL || fast->next == NULL) {
+            return NULL;
+        }
+
+        // Phase 2: Find cycle starting point
+        slow = head;
+
+        while (slow != fast) {
+            slow = slow->next;
             fast = fast->next;
         }
 
-        slow = slow->next;
-
-        if(slow == fast) {
-            return slow;
-        }
-    }
-
-    return NULL;
-}
-public:
-    ListNode *detectCycle(ListNode *head) {
-         if(head==NULL){
-        return NULL;
-    }
-    ListNode* intersection = FloydDetectLoop(head);
-    if(intersection==NULL){
-        return NULL;
-    }
-    ListNode* slow=head;
-    while(slow!=intersection){
-        slow=slow->next;
-        intersection=intersection->next;
-    }
-    return slow;
+        return slow;
     }
 };
