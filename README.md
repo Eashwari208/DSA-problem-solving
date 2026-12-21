@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0009-palindrome-number) |
 | [0231-power-of-two](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0231-power-of-two) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Eashwari208/DSA-problem-solving/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2235-add-two-integers](https://github.com/Eashwari208/DSA-problem-solving/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/Eashwari208/DSA-problem-solving/tree/master/2413-smallest-even-multiple) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Eashwari208/DSA-problem-solving/tree/master/2520-count-the-digits-that-divide-a-number) |
@@ -84,4 +85,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0231-power-of-two) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Eashwari208/DSA-problem-solving/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 <!---LeetCode Topics End-->
