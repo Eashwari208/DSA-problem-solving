@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0904-fruit-into-baskets](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0904-fruit-into-baskets) |
+| [1929-concatenation-of-array](https://github.com/Eashwari208/DSA-problem-solving/tree/master/1929-concatenation-of-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -110,4 +111,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0148-sort-list) |
+## Simulation
+|  |
+| ------- |
+| [1929-concatenation-of-array](https://github.com/Eashwari208/DSA-problem-solving/tree/master/1929-concatenation-of-array) |
 <!---LeetCode Topics End-->
