@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0009-palindrome-number) |
 | [0231-power-of-two](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0231-power-of-two) |
+| [0412-fizz-buzz](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0412-fizz-buzz) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Eashwari208/DSA-problem-solving/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Eashwari208/DSA-problem-solving/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2235-add-two-integers](https://github.com/Eashwari208/DSA-problem-solving/tree/master/2235-add-two-integers) |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0020-valid-parentheses) |
+| [0412-fizz-buzz](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0412-fizz-buzz) |
 ## Backtracking
 |  |
 | ------- |
@@ -118,5 +120,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0412-fizz-buzz) |
 | [1929-concatenation-of-array](https://github.com/Eashwari208/DSA-problem-solving/tree/master/1929-concatenation-of-array) |
 <!---LeetCode Topics End-->
