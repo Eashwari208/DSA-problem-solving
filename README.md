@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0217-contains-duplicate](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0217-contains-duplicate) |
 | [0904-fruit-into-baskets](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0904-fruit-into-baskets) |
+| [1470-shuffle-the-array](https://github.com/Eashwari208/DSA-problem-solving/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/Eashwari208/DSA-problem-solving/tree/master/1929-concatenation-of-array) |
 ## Two Pointers
 |  |
