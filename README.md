@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0904-fruit-into-baskets) |
 | [1470-shuffle-the-array](https://github.com/Eashwari208/DSA-problem-solving/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/Eashwari208/DSA-problem-solving/tree/master/1929-concatenation-of-array) |
+| [3005-count-elements-with-maximum-frequency](https://github.com/Eashwari208/DSA-problem-solving/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Two Pointers
 |  |
 | ------- |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0142-linked-list-cycle-ii) |
 | [0217-contains-duplicate](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0217-contains-duplicate) |
 | [0904-fruit-into-baskets](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0904-fruit-into-baskets) |
+| [3005-count-elements-with-maximum-frequency](https://github.com/Eashwari208/DSA-problem-solving/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Sliding Window
 |  |
 | ------- |
@@ -127,4 +129,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0155-min-stack) |
+## Counting
+|  |
+| ------- |
+| [3005-count-elements-with-maximum-frequency](https://github.com/Eashwari208/DSA-problem-solving/tree/master/3005-count-elements-with-maximum-frequency) |
 <!---LeetCode Topics End-->
