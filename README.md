@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0142-linked-list-cycle-ii) |
 | [0217-contains-duplicate](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0217-contains-duplicate) |
+| [0387-first-unique-character-in-a-string](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0387-first-unique-character-in-a-string) |
 | [0904-fruit-into-baskets](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0904-fruit-into-baskets) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Eashwari208/DSA-problem-solving/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Sliding Window
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0020-valid-parentheses) |
+| [0387-first-unique-character-in-a-string](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0387-first-unique-character-in-a-string) |
 | [0412-fizz-buzz](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0412-fizz-buzz) |
 ## Backtracking
 |  |
@@ -132,5 +134,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0387-first-unique-character-in-a-string) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Eashwari208/DSA-problem-solving/tree/master/3005-count-elements-with-maximum-frequency) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
