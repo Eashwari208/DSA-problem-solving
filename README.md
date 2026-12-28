@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0217-contains-duplicate](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0268-missing-number) |
 | [0904-fruit-into-baskets](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0904-fruit-into-baskets) |
 | [1470-shuffle-the-array](https://github.com/Eashwari208/DSA-problem-solving/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/Eashwari208/DSA-problem-solving/tree/master/1929-concatenation-of-array) |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0142-linked-list-cycle-ii) |
 | [0217-contains-duplicate](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0268-missing-number) |
 | [0387-first-unique-character-in-a-string](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0387-first-unique-character-in-a-string) |
 | [0904-fruit-into-baskets](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0904-fruit-into-baskets) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Eashwari208/DSA-problem-solving/tree/master/3005-count-elements-with-maximum-frequency) |
@@ -44,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0009-palindrome-number) |
 | [0231-power-of-two](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0268-missing-number) |
 | [0412-fizz-buzz](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0412-fizz-buzz) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Eashwari208/DSA-problem-solving/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Eashwari208/DSA-problem-solving/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
@@ -78,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0015-3sum) |
 | [0148-sort-list](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0148-sort-list) |
 | [0217-contains-duplicate](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0268-missing-number) |
 ## Linked List
 |  |
 | ------- |
@@ -113,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0268-missing-number) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Eashwari208/DSA-problem-solving/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Divide and Conquer
 |  |
@@ -140,4 +145,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0387-first-unique-character-in-a-string) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/Eashwari208/DSA-problem-solving/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
