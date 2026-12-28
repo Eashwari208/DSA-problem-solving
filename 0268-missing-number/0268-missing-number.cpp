@@ -1,15 +1,13 @@
 class Solution {
 public:
     int missingNumber(vector<int>& nums) {
-        vector<int> freq(nums.size() + 1, 0);
-        for(int i=0;i<nums.size();i++){
-            int index= nums[i];
-            freq[index]=1;
+        int n = nums.size();
+        int xor1 =0;
+        int xor2 = 0;
+        for(int i=0;i<n;i++){
+            xor2 = xor2 ^ nums[i];
+            xor1 = xor1 ^ (i+1);
         }
-        for(int i=0;i<=nums.size();i++){
-            if(freq[i]==0)
-                return i;
-        }
-        return -1;
-    }
+        return xor1^xor2;
+    } 
 };
